@@ -19,6 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/dennishilk/JustOneMoreAdventure/releases/download/v0.4.0/JustOneMoreAdventure-v0.4.0.zip"><strong>Download v0.4.0</strong></a> ·
+  <a href="https://www.curseforge.com/wow/addons/just-one-more-adventure"><strong>CurseForge</strong></a> ·
   <a href="https://github.com/dennishilk/JustOneMoreAdventure/releases/tag/v0.4.0">Versionshinweise</a> ·
   <a href="https://github.com/dennishilk/JustOneMoreAdventure/issues">Fehler melden</a> ·
   <a href="https://youtu.be/647FkDkOqoc"><strong>Addon-Vorstellung ansehen</strong></a> ·
@@ -50,7 +51,7 @@ Aktiviere das Wheel unter **Abenteuer** und belege **Adventure Wheel (halten)** 
 
 ## Installation und erste Runde
 
-1. Lade die **Installations-ZIP** oben herunter. Entpacke den Ordner `JustOneMoreAdventure` nach `_forever_/Interface/AddOns/`. Direkt im Ordner muss `JustOneMoreAdventure.toc` liegen.
+1. Installiere das Addon über [CurseForge](https://www.curseforge.com/wow/addons/just-one-more-adventure) oder lade die **Installations-ZIP** oben herunter. Bei manueller Installation: Entpacke den Ordner `JustOneMoreAdventure` nach `_forever_/Interface/AddOns/`. Direkt im Ordner muss `JustOneMoreAdventure.toc` liegen.
 2. Öffne mit Linksklick auf den Minimap-Kompass oder `/joa` das Menü. Wähle **Cinematic**. Für die Ansicht im Titelbild deaktiviere den Ego-Zoom und verwende dein WoW-Kürzel zum Ausblenden des Interfaces.
 3. Belege vor der ersten Aufnahme **Zurück mit Interface**. Alternativ bringt dich `/joa back` zum Standard mit sichtbarem Interface zurück.
 

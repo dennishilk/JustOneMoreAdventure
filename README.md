@@ -19,6 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/dennishilk/JustOneMoreAdventure/releases/download/v0.4.0/JustOneMoreAdventure-v0.4.0.zip"><strong>Download v0.4.0</strong></a> ·
+  <a href="https://www.curseforge.com/wow/addons/just-one-more-adventure"><strong>CurseForge</strong></a> ·
   <a href="https://github.com/dennishilk/JustOneMoreAdventure/releases/tag/v0.4.0">Release notes</a> ·
   <a href="https://github.com/dennishilk/JustOneMoreAdventure/issues">Report an issue</a> ·
   <a href="https://youtu.be/647FkDkOqoc"><strong>Watch the addon showcase</strong></a> ·
@@ -50,7 +51,7 @@ Enable the wheel under **Adventure** and bind **Adventure Wheel (hold)** under *
 
 ## Install and start exploring
 
-1. Download the **install ZIP** above. Extract `JustOneMoreAdventure` into `_forever_/Interface/AddOns/`. The folder should directly contain `JustOneMoreAdventure.toc`.
+1. Install the addon via [CurseForge](https://www.curseforge.com/wow/addons/just-one-more-adventure) or download the **install ZIP** above. For manual installation: extract `JustOneMoreAdventure` into `_forever_/Interface/AddOns/`. The folder should directly contain `JustOneMoreAdventure.toc`.
 2. Left-click the minimap compass or type `/joa`. Choose **Cinematic**. For the view in the opening screenshot, turn off first-person zoom and use your WoW Toggle UI key.
 3. Bind **Return and show interface** before recording. You can also use `/joa back` to return to Standard with the interface visible.
 
