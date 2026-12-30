@@ -21,6 +21,7 @@
   <a href="https://github.com/dennishilk/JustOneMoreAdventure/releases/download/v0.4.0/JustOneMoreAdventure-v0.4.0.zip"><strong>Download v0.4.0</strong></a> ·
   <a href="https://github.com/dennishilk/JustOneMoreAdventure/releases/tag/v0.4.0">Versionshinweise</a> ·
   <a href="https://github.com/dennishilk/JustOneMoreAdventure/issues">Fehler melden</a> ·
+  <a href="https://youtu.be/647FkDkOqoc"><strong>Addon-Vorstellung ansehen</strong></a> ·
   <a href="https://youtu.be/zeDIl9EBjvQ">Ingame-Video ansehen</a>
 </p>
 
