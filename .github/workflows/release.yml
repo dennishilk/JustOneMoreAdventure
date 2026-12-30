@@ -1,0 +1,57 @@
+name: Validate, package and release
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: joa-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y lua5.1 lua5.4
+      - name: Validate docs and build the install ZIP
+        run: python3 tools/package.py
+      - name: Test the actual installation on both Lua versions
+        run: |
+          unzip -q dist/*.zip -d "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/JustOneMoreAdventure"
+          for version in 5.1 5.4; do
+            for file in *.lua; do "luac$version" -p "$file"; done
+            "lua$version" "$GITHUB_WORKSPACE/JustOneMoreAdventure/tests/spec.lua"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JustOneMoreAdventure-v0.4.0
+          path: dist/
+          if-no-files-found: error
+  release:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: JustOneMoreAdventure-v0.4.0
+          path: dist
+      - name: Publish v0.4.0 once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cd dist
+          sha256sum --check JustOneMoreAdventure-v0.4.0.zip.sha256
+          if ! gh release view v0.4.0 >/dev/null 2>&1; then
+            gh release create v0.4.0 JustOneMoreAdventure-v0.4.0.zip{,.sha256} \
+              --target "$GITHUB_SHA" --latest --title 'Just One More Adventure v0.4.0' \
+              --notes-file ../docs/RELEASE-NOTES.md
+          fi

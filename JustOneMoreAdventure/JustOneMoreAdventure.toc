@@ -1,0 +1,25 @@
+## Interface: 16001
+## Title: Just One More Adventure
+## Notes: Cinematic • /joa
+## Notes-deDE: Cinematic • /joa
+## Author: Dennis Hilk
+## Version: 0.4.0
+## SavedVariables: JOARecovery
+## SavedVariablesPerCharacter: JOAOptions
+## IconTexture: Interface\AddOns\JustOneMoreAdventure\Media\Compass
+## X-License: MIT
+## X-Website: https://www.dennishilk.com/
+
+Core.lua
+Locales.lua
+Language.lua
+Loot.lua
+Camera.lua
+Visibility.lua
+Overlay.lua
+Travel.lua
+Wheel.lua
+About.lua
+Settings.lua
+Minimap.lua
+Events.lua

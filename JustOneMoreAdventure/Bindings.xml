@@ -1,0 +1,9 @@
+<Bindings>
+    <Binding name="JOA_TOGGLE" header="JOA">JOACommand("toggle")</Binding>
+    <Binding name="JOA_POV">JOACommand("pov")</Binding>
+    <Binding name="JOA_HUD">JOACommand("hud")</Binding>
+    <Binding name="JOA_RESTORE">JOACommand("restore")</Binding>
+    <Binding name="JOA_BACK">JOACommand("back")</Binding>
+    <Binding name="JOA_WHEEL" runOnUp="true">JOAWheel(keystate)</Binding>
+    <Binding name="JOA_BAGS">JOACommand("bags")</Binding>
+</Bindings>
